@@ -75,8 +75,8 @@ export function ScrollCanvas({ framesRef, progressRef, ready }: ScrollCanvasProp
 
     const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     const creamBg =
-      getComputedStyle(document.documentElement).getPropertyValue('--color-cream').trim() ||
-      '#FFF4E8';
+      getComputedStyle(document.documentElement).getPropertyValue('--color-soft-white').trim() ||
+      '#FFF9FC';
 
     let stageW = container.clientWidth || 720;
     let stageH = container.clientHeight || 720;
@@ -193,7 +193,7 @@ export function ScrollCanvas({ framesRef, progressRef, ready }: ScrollCanvasProp
     <div
       ref={containerRef}
       data-slot="cinematic-animation-layer"
-      className="relative h-full w-full bg-[var(--color-cream)]"
+      className="relative h-full w-full bg-[var(--color-soft-white)]"
       aria-label="Watercolor architectural walkthrough of LM Studio Family Salon"
       role="img"
     >

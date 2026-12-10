@@ -1,78 +1,96 @@
 :root {
   /* ========================================================================
-     LM STUDIO — "THE BEAUTY EDIT" COLOR & EDITORIAL TOKENS
+     LM STUDIO — DREAMY WATERCOLOR BEAUTY EDITORIAL TOKENS
      ======================================================================== */
 
-  /* Core Brand Palette */
-  --color-cream: #FFF6E9;          /* Vanilla Paper — primary ~55% neutral canvas */
-  --color-cream-bright: #FFFBF4;
-  --color-paper: #FFF6E9;
-  --color-coral: #EF493F;          /* Cherry Coral — signature statement accent */
-  --color-coral-btn: #C92E25;      /* WCAG AA >= 5.1:1 with Vanilla Paper text */
-  --color-coral-deep: #A8231B;
-  --color-butter: #FFE17B;         /* Butter Yellow — playful highlights & stickers */
-  --color-petal: #F6D7DE;          /* Petal Pink — subtle supporting accent */
-  --color-petal-tint: #FCF0F3;
-  --color-lilac: #B9ADE9;          /* Digital Lilac — controlled creative contrast */
-  --color-lilac-tint: #F4F1FC;
-  --color-cherry: #35252E;         /* Black Cherry — deep editorial contrast */
-  --color-cherry-deep: #24171F;
-  --color-teal: #174C46;           /* Original Botanical Teal */
-  --color-teal-deep: #103733;
+  /* Primary Colors */
+  --color-baby-pink: #FCE4EE;
+  --color-lavender: #DCD0FA;
+  --color-orchid: #8055C7;
+  --color-orchid-hover: #6B3FB5;     /* High contrast AA button state */
+  --color-deep-violet: #30243F;
+  --color-soft-white: #FFF9FC;
 
-  /* Semantic Ink & Contrast Tokens (WCAG AA >= 4.5:1) */
-  --color-studio-bg: var(--color-cream);
-  --color-ink: var(--color-cherry);
-  --color-ink-muted: #523E49;
-  --color-ink-subtle: #6B5561;
-  --color-on-dark: var(--color-cream);
-  --color-on-dark-muted: rgba(255, 246, 233, 0.82);
+  /* Supporting Colors */
+  --color-dusty-rose: #D85A91;       /* Large serif italic display emphasis */
+  --color-dusty-rose-aa: #B13B70;    /* AA >= 4.5:1 for smaller text on light tint */
+  --color-deep-plum: #59254F;
+  --color-deep-plum-dark: #431B3B;
+  --color-soft-blush: #F9D9E4;
+  --color-light-lilac: #EEE5FC;
+  --color-teal: #174C46;             /* Heritage storefront architectural accent */
 
-  /* Brand Actions */
-  --color-accent: var(--color-coral-btn);
-  --color-accent-hover: var(--color-coral-deep);
-  --color-on-accent: var(--color-cream);
+  /* Semantic Background & Text Tokens (WCAG AA compliant) */
+  --color-cream: var(--color-soft-white);
+  --color-paper: var(--color-soft-white);
+  --color-studio-bg: var(--color-soft-white);
+  --color-ink: var(--color-deep-violet);
+  --color-ink-muted: #503D64;        /* ~7.8:1 on #FFF9FC */
+  --color-ink-subtle: #66547B;       /* ~5.6:1 on #FFF9FC */
+  --color-on-dark: var(--color-soft-white);
+  --color-on-dark-muted: rgba(255, 249, 252, 0.86);
 
-  /* Semantic Status */
+  /* Interactive States */
+  --color-accent: var(--color-orchid);
+  --color-accent-hover: var(--color-orchid-hover);
+  --color-primary-cta: var(--color-deep-plum);
+  --color-primary-cta-hover: var(--color-deep-violet);
+  --color-on-accent: var(--color-soft-white);
+
+  /* Semantic Validation States (Harmonized with Violet/Plum/Teal Palette) */
   --color-success: var(--color-teal);
-  --color-success-tint: #E4F0EC;
-  --color-error: #A8231B;
-  --color-error-tint: #FDECEB;
+  --color-success-tint: #EAF3F0;
+  --color-error: #8C2654;
+  --color-error-tint: #FCE8F1;
 
-  /* Editorial Hairlines */
-  --color-border: rgba(53, 37, 46, 0.14);
-  --color-border-strong: rgba(53, 37, 46, 0.3);
-  --color-border-light: rgba(255, 246, 233, 0.22);
+  /* Hairlines & Borders */
+  --color-border: rgba(48, 36, 63, 0.14);
+  --color-border-strong: rgba(48, 36, 63, 0.30);
+  --color-border-light: rgba(255, 249, 252, 0.24);
 
-  /* Typography — Coherent 2-Family Pairing */
-  --font-display: 'Fraunces', Georgia, serif;
+  /* Typography — Coordinated Editorial Pairing */
+  --font-display: 'Playfair Display', Georgia, serif;
+  --font-italic: 'Cormorant Garamond', 'Playfair Display', Georgia, serif;
   --font-sans: 'Manrope', -apple-system, BlinkMacSystemFont, sans-serif;
 
   /* Fluid Editorial Scale */
-  --text-hero: clamp(2.7rem, 5.2vw, 5.45rem);
-  --text-display: clamp(2.25rem, 4.3vw, 4.3rem);
-  --text-section: clamp(1.9rem, 3.1vw, 3.15rem);
-  --text-service: clamp(1.45rem, 2.2vw, 2.15rem);
+  --text-hero: clamp(2.7rem, 4.8vw, 5.85rem);
+  --text-display: clamp(2.35rem, 4.5vw, 4.95rem);
+  --text-section: clamp(2rem, 3.3vw, 3.35rem);
+  --text-secondary: clamp(1.75rem, 2.6vw, 2.75rem);
+  --text-service: clamp(1.5rem, 2.25vw, 2.35rem);
   --text-quote: clamp(1.5rem, 2.5vw, 2.45rem);
   --text-footer-mark: clamp(3.1rem, 9vw, 8rem);
 
   /* Spacing & Layout */
   --header-height: 76px;
-  --container-max: 1400px;
-  --section-pad-y: clamp(4.25rem, 7.5vw, 7rem);
+  --container-max: 1440px;
+  --section-pad-y: clamp(4.5rem, 8vw, 7.5rem);
 
   /* Consistent Radius Scale */
   --radius-control: 9999px;
-  --radius-frame: 20px;
+  --radius-frame: 22px;
 
-  /* Atmospheric Depth */
-  --shadow-soft: 0 18px 46px -22px rgba(53, 37, 46, 0.18);
-  --shadow-drawer: -16px 0 48px -12px rgba(36, 23, 31, 0.28);
+  /* Soft Watercolor Atmospheric Shadows (tinted violet/plum, no harsh black) */
+  --shadow-soft: 0 18px 46px -22px rgba(48, 36, 63, 0.16);
+  --shadow-sticker: 0 10px 24px -10px rgba(89, 37, 79, 0.18);
+  --shadow-drawer: -16px 0 48px -12px rgba(48, 36, 63, 0.26);
 
-  /* Motion */
-  --duration-fast: 200ms;
-  --duration-base: 380ms;
-  --duration-slow: 720ms;
+  /* Motion Durations & Easing */
+  --duration-fast: 220ms;
+  --duration-base: 420ms;
+  --duration-slow: 780ms;
   --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
-  --ease-playful: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --ease-playful: cubic-bezier(0.34, 1.35, 0.64, 1);
+
+  /* Layer Priorities (Section 13 Visual Architecture) */
+  --z-paper: 0;
+  --z-clouds: 5;
+  --z-cinematic: 15;
+  --z-masks: 18;
+  --z-editorial: 25;
+  --z-stickers: 30;
+  --z-header: 40;
+  --z-drawer: 55;
+  --z-intro: 70;
 }

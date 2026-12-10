@@ -3,7 +3,6 @@ import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import Lenis from 'lenis';
 import { BookingDrawer } from './components/BookingDrawer';
-import { ColorWashEntrance } from './components/ColorWashEntrance';
 import { GallerySection } from './components/GallerySection';
 import { PreloaderOverlay } from './components/PreloaderOverlay';
 import { ServiceMenuSection } from './components/ServiceMenuSection';
@@ -13,6 +12,8 @@ import { StudioTeamSection } from './components/StudioTeamSection';
 import { TestimonialsSection } from './components/TestimonialsSection';
 import { VisitSection } from './components/VisitSection';
 import { WalkthroughSection } from './components/WalkthroughSection';
+import { WatercolorSectionTransition } from './components/WatercolorBackground';
+import { WatercolorBrushIntro } from './components/WatercolorBrushIntro';
 import { WelcomeSection } from './components/WelcomeSection';
 import { SALON_SERVICES, SHOWCASE_STOPS, type SalonService } from './data/salonData';
 import { useFramePreloader } from './hooks/useFramePreloader';
@@ -34,7 +35,6 @@ function getBeatEnvelope(p: number, idx: number): { alpha: number; y: number } {
   const span = Math.max(0.05, end - start);
   const local = Math.max(0, Math.min(1, (p - start) / span));
 
-  // Keep typography crisp and legible across 100% of every beat's scroll range
   let alpha = 1;
   let y = 0;
 
@@ -90,7 +90,7 @@ export function App() {
       lenis.raf(time * 1000);
     };
     gsap.ticker.add(tickerFn);
-    gsap.ticker.lagSmoothing(0);
+    gsap.ticker.lagSmoothing(500, 33);
 
     let lastStageIdx = 0;
 
@@ -215,7 +215,7 @@ export function App() {
       return;
     }
 
-    const targetY = Math.max(0, el.getBoundingClientRect().top + window.scrollY - 64);
+    const targetY = Math.max(0, el.getBoundingClientRect().top + window.scrollY - 80);
     if (lenisRef.current) {
       lenisRef.current.start();
       lenisRef.current.scrollTo(targetY, { duration: 1.0 });
@@ -232,9 +232,9 @@ export function App() {
   }, []);
 
   return (
-    <div className="min-h-screen bg-[var(--color-cream)] text-[var(--color-ink)]">
+    <div className="min-h-screen bg-[var(--color-soft-white)] text-[var(--color-deep-violet)]">
       <PreloaderOverlay progress={progress} ready={ready} error={error} onRetry={retry} />
-      <ColorWashEntrance />
+      <WatercolorBrushIntro />
 
       <StudioHeader
         activeSection={activeSection}
@@ -263,7 +263,11 @@ export function App() {
 
         <WelcomeSection />
 
+        <WatercolorSectionTransition variant="lavender" />
+
         <ServiceMenuSection onBookService={openBookingWithService} />
+
+        <WatercolorSectionTransition variant="pink" flip />
 
         <StudioTeamSection />
 

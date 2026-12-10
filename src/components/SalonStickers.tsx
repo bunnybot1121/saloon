@@ -5,115 +5,276 @@ interface StickerProps {
   style?: React.CSSProperties;
 }
 
-/**
- * 1. "Good Hair Day" — Vintage beauty campaign starburst seal
- * Purpose: Reinforces opening hero message in Zone A
- */
+const BASE = '/assets/beauty-editorial/stickers';
+
+/** 1. "Your Beauty Edit" — Hero scalloped die-cut sticker with pink satin ribbon */
+export function YourBeautyEditSticker({ className, style }: StickerProps) {
+  return (
+    <img
+      src={`${BASE}/your-beauty-edit.webp`}
+      alt=""
+      aria-hidden="true"
+      data-sticker="your-beauty-edit"
+      style={style}
+      decoding="async"
+      className={cn(
+        'pointer-events-none h-auto w-28 select-none object-contain -rotate-3 drop-shadow-[0_10px_20px_rgba(48,36,63,0.16)] sm:w-32',
+        className,
+      )}
+    />
+  );
+}
+
+/** 2. "Good Hair Day" — Deep Plum scalloped seal sticker with pink satin bow */
 export function GoodHairDaySticker({ className, style }: StickerProps) {
   return (
-    <div
-      style={style}
+    <img
+      src={`${BASE}/good-hair-day.webp`}
+      alt=""
       aria-hidden="true"
+      data-sticker="good-hair-day"
+      style={style}
+      decoding="async"
       className={cn(
-        'pointer-events-none relative inline-flex size-20 select-none items-center justify-center transition-transform duration-300 sm:size-24',
+        'pointer-events-none h-auto w-28 select-none object-contain rotate-2 drop-shadow-[0_10px_22px_rgba(48,36,63,0.2)] sm:w-32',
         className,
       )}
-    >
-      <svg viewBox="0 0 120 120" className="absolute inset-0 size-full text-[var(--color-butter)]">
-        <path
-          d="M60 4 L71 19 L89 12 L91 31 L110 35 L101 52 L116 66 L99 77 L105 95 L86 96 L81 114 L64 104 L49 116 L40 99 L21 102 L22 83 L5 74 L17 58 L7 41 L25 34 L25 15 L44 21 Z"
-          fill="currentColor"
-          stroke="var(--color-cherry)"
-          strokeWidth="1.5"
-          strokeLinejoin="round"
-        />
-      </svg>
-      <span className="relative z-10 -rotate-6 text-center font-display text-[11px] font-bold italic leading-[1.05] text-[var(--color-cherry)] sm:text-xs">
-        Good
-        <br />
-        Hair Day
-      </span>
-    </div>
+    />
   );
 }
 
-/**
- * 2. "A Little Self-Love" — Hand-cut editorial ribbon tag
- * Purpose: Supports Welcome section philosophy
- */
+/** 3. "A Little Self-Love" — Soft baby-pink watercolor cloud sticker */
 export function SelfLoveSticker({ className, style }: StickerProps) {
   return (
-    <div
-      style={style}
+    <img
+      src={`${BASE}/a-little-self-love.webp`}
+      alt=""
       aria-hidden="true"
+      data-sticker="a-little-self-love"
+      style={style}
+      loading="lazy"
+      decoding="async"
       className={cn(
-        'pointer-events-none inline-flex -rotate-2 select-none items-center gap-2 rounded-full border border-[var(--color-cherry)] bg-[var(--color-butter)] px-4 py-1.5 text-[11px] font-extrabold tracking-[0.12em] uppercase text-[var(--color-cherry)] shadow-[var(--shadow-soft)]',
+        'pointer-events-none h-auto w-48 select-none object-contain -rotate-2 drop-shadow-[0_10px_18px_rgba(89,37,79,0.14)] sm:w-56',
         className,
       )}
-    >
-      <svg viewBox="0 0 20 20" className="size-3.5 text-[var(--color-coral)]" fill="currentColor">
-        <path d="M10 17.2s-6.5-4.1-6.5-8.9A3.8 3.8 0 0 1 10 5.8a3.8 3.8 0 0 1 6.5 2.5c0 4.8-6.5 8.9-6.5 8.9Z" />
-      </svg>
-      <span>A Little Self-Love</span>
-    </div>
+    />
   );
 }
 
-/**
- * 3. "Made for You" — Curved circular beauty editorial stamp
- * Purpose: Supports Salon Experience & Stylist Craft section
- */
-export function MadeForYouSticker({ className, style }: StickerProps) {
+/** 4. "Beauty Begins with You" — Lavender oval die-cut sticker with pink lily */
+export function BeautyBeginsWithYouSticker({ className, style }: StickerProps) {
   return (
-    <div
-      style={style}
+    <img
+      src={`${BASE}/beauty-begins-with-you.webp`}
+      alt=""
       aria-hidden="true"
+      data-sticker="beauty-begins-with-you"
+      style={style}
+      loading="lazy"
+      decoding="async"
       className={cn(
-        'pointer-events-none relative inline-flex size-24 select-none items-center justify-center rounded-full border border-[var(--color-cherry)] bg-[var(--color-lilac)]/90 text-[var(--color-cherry)] shadow-[var(--shadow-soft)]',
+        'pointer-events-none h-auto w-44 select-none object-contain -rotate-2 drop-shadow-[0_10px_18px_rgba(89,37,79,0.14)] sm:w-52',
         className,
       )}
-    >
-      <svg viewBox="0 0 100 100" className="size-full">
-        <defs>
-          <path id="lm-stamp-circle" d="M 50,50 m -34,0 a 34,34 0 1,1 68,0 a 34,34 0 1,1 -68,0" />
-        </defs>
-        <text
-          fill="currentColor"
-          fontSize="9.5"
-          fontWeight="800"
-          letterSpacing="2.2"
-          className="uppercase"
-        >
-          <textPath href="#lm-stamp-circle" startOffset="0%">
-            MADE FOR YOU · LM STUDIO ·
-          </textPath>
-        </text>
-      </svg>
-      <span className="absolute font-display text-sm font-bold italic text-[var(--color-cherry)]">
-        Crafted
-      </span>
-    </div>
+    />
   );
 }
 
-/**
- * 4. "Make Time for You" — Interactive-accent hand-cut ticket sticker
- * Purpose: Accompanies the Appointment booking CTA
- */
+/** 5. "Your Beauty Space" — Blush scalloped seal sticker */
+export function YourBeautySpaceSticker({ className, style }: StickerProps) {
+  return (
+    <img
+      src={`${BASE}/your-beauty-space.webp`}
+      alt=""
+      aria-hidden="true"
+      data-sticker="your-beauty-space"
+      style={style}
+      loading="lazy"
+      decoding="async"
+      className={cn(
+        'pointer-events-none h-auto w-28 select-none object-contain rotate-3 drop-shadow-[0_10px_18px_rgba(89,37,79,0.14)] sm:w-32',
+        className,
+      )}
+    />
+  );
+}
+
+/** 6. "Make Time for You" — Lavender scalloped cloud sticker */
 export function MakeTimeSticker({ className, style }: StickerProps) {
   return (
+    <img
+      src={`${BASE}/make-time-for-you.webp`}
+      alt=""
+      aria-hidden="true"
+      data-sticker="make-time-for-you"
+      style={style}
+      loading="lazy"
+      decoding="async"
+      className={cn(
+        'pointer-events-none h-auto w-44 select-none object-contain -rotate-3 drop-shadow-[0_10px_20px_rgba(48,36,63,0.18)] sm:w-48',
+        className,
+      )}
+    />
+  );
+}
+
+/** 7. "Your Moment at LM Studio" — Pink scalloped editorial sticker */
+export function YourMomentSticker({ className, style }: StickerProps) {
+  return (
+    <img
+      src={`${BASE}/your-moment-lm-studio.webp`}
+      alt=""
+      aria-hidden="true"
+      data-sticker="your-moment-at-lm-studio"
+      style={style}
+      loading="lazy"
+      decoding="async"
+      className={cn(
+        'pointer-events-none h-auto w-40 select-none object-contain -rotate-2 drop-shadow-[0_10px_18px_rgba(89,37,79,0.14)] sm:w-48',
+        className,
+      )}
+    />
+  );
+}
+
+/** 8. "Glam Day" — Baby-pink cloud script sticker */
+export function GlamDaySticker({ className, style }: StickerProps) {
+  return (
+    <img
+      src={`${BASE}/glam-day.webp`}
+      alt=""
+      aria-hidden="true"
+      data-sticker="glam-day"
+      style={style}
+      loading="lazy"
+      decoding="async"
+      className={cn(
+        'pointer-events-none h-auto w-36 select-none object-contain -rotate-3 drop-shadow-[0_10px_18px_rgba(89,37,79,0.14)] sm:w-44',
+        className,
+      )}
+    />
+  );
+}
+
+/** 9. "Refresh, Restyle, Renew" — Lavender satin banner sticker */
+export function RefreshRestyleRenewSticker({ className, style }: StickerProps) {
+  return (
+    <img
+      src={`${BASE}/refresh-restyle-renew.webp`}
+      alt=""
+      aria-hidden="true"
+      data-sticker="refresh-restyle-renew"
+      style={style}
+      loading="lazy"
+      decoding="async"
+      className={cn(
+        'pointer-events-none h-auto w-48 select-none object-contain rotate-2 drop-shadow-[0_10px_18px_rgba(48,36,63,0.14)] sm:w-56',
+        className,
+      )}
+    />
+  );
+}
+
+/** 10. "Confidence Looks Good on You" — Baby-pink watercolor cloud sticker */
+export function ConfidenceLooksGoodSticker({ className, style }: StickerProps) {
+  return (
+    <img
+      src={`${BASE}/confidence-looks-good.webp`}
+      alt=""
+      aria-hidden="true"
+      data-sticker="confidence-looks-good"
+      style={style}
+      loading="lazy"
+      decoding="async"
+      className={cn(
+        'pointer-events-none h-auto w-44 select-none object-contain -rotate-2 drop-shadow-[0_10px_18px_rgba(89,37,79,0.14)] sm:w-52',
+        className,
+      )}
+    />
+  );
+}
+
+/** 11. "Made for You" — Lavender oval badge sticker */
+export function MadeForYouSticker({ className, style }: StickerProps) {
+  return (
+    <img
+      src={`${BASE}/made-for-you.webp`}
+      alt=""
+      aria-hidden="true"
+      data-sticker="made-for-you"
+      style={style}
+      loading="lazy"
+      decoding="async"
+      className={cn(
+        'pointer-events-none h-auto w-36 select-none object-contain rotate-3 drop-shadow-[0_8px_16px_rgba(48,36,63,0.15)] sm:w-44',
+        className,
+      )}
+    />
+  );
+}
+
+/** 12. "Salon Experience" — Lavender-pink painted brushstroke sticker */
+export function SalonExperienceSticker({ className, style }: StickerProps) {
+  return (
+    <img
+      src={`${BASE}/salon-experience.webp`}
+      alt=""
+      aria-hidden="true"
+      data-sticker="salon-experience"
+      style={style}
+      loading="lazy"
+      decoding="async"
+      className={cn(
+        'pointer-events-none h-auto w-44 select-none object-contain -rotate-2 drop-shadow-[0_10px_18px_rgba(48,36,63,0.14)] sm:w-52',
+        className,
+      )}
+    />
+  );
+}
+
+/** 13. "Book Your Chair" — Interactive or decorative Deep Plum ribbon sticker */
+export function BookYourChairRibbon({
+  className,
+  style,
+  onClick,
+}: StickerProps & { onClick?: () => void }) {
+  const imgEl = (
+    <img
+      src={`${BASE}/book-your-chair-ribbon.webp`}
+      alt={onClick ? 'Book your chair at LM Studio' : ''}
+      className="h-auto w-48 object-contain sm:w-52"
+    />
+  );
+
+  if (onClick) {
+    return (
+      <button
+        type="button"
+        onClick={onClick}
+        style={style}
+        aria-label="Book your chair appointment"
+        className={cn(
+          'salon-control inline-flex cursor-pointer items-center justify-center rounded-xl rotate-2 drop-shadow-[0_10px_20px_rgba(48,36,63,0.2)] hover:rotate-0 hover:scale-[1.04]',
+          className,
+        )}
+      >
+        {imgEl}
+      </button>
+    );
+  }
+
+  return (
     <div
+      data-sticker="book-your-chair"
       style={style}
       aria-hidden="true"
       className={cn(
-        'pointer-events-none inline-flex rotate-3 select-none items-center gap-2 rounded-lg border border-dashed border-[var(--color-cherry)] bg-[var(--color-butter)] px-3.5 py-1.5 font-display text-sm font-bold italic text-[var(--color-cherry)] shadow-md',
+        'pointer-events-none inline-flex select-none rotate-2 drop-shadow-[0_10px_20px_rgba(48,36,63,0.16)]',
         className,
       )}
     >
-      <span>Make Time for You</span>
-      <svg viewBox="0 0 24 24" className="size-3.5 text-[var(--color-coral-btn)]" fill="currentColor">
-        <path d="M12 1l2.4 7.6L22 11l-7.6 2.4L12 21l-2.4-7.6L2 11l7.6-2.4z" />
-      </svg>
+      {imgEl}
     </div>
   );
 }

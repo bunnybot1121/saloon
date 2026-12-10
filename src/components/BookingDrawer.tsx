@@ -154,29 +154,29 @@ export function BookingDrawer({
       role="dialog"
       aria-modal="true"
       aria-labelledby="booking-drawer-title"
-      className="fixed inset-0 z-50 flex justify-end"
+      className="fixed inset-0 z-[var(--z-drawer)] flex justify-end"
     >
       <div
-        className="fixed inset-0 bg-[var(--color-cherry-deep)]/45 backdrop-blur-xs"
+        className="fixed inset-0 bg-[var(--color-deep-violet)]/45 backdrop-blur-xs"
         onClick={onClose}
         aria-hidden="true"
       />
 
       <div
         ref={panelRef}
-        className="relative z-10 flex h-full w-full max-w-md flex-col overflow-y-auto border-l border-[var(--color-border)] bg-[var(--color-cream-bright)] p-6 shadow-[var(--shadow-drawer)] sm:p-8"
+        className="relative z-10 flex h-full w-full max-w-md flex-col overflow-y-auto border-l border-[var(--color-border)] bg-[var(--color-soft-white)] p-6 shadow-[var(--shadow-drawer)] sm:p-8"
       >
         <div className="flex items-start justify-between gap-4 border-b border-[var(--color-border)] pb-4">
           <div>
-            <p className="inline-flex items-center gap-1.5 text-[11px] font-bold tracking-[0.16em] uppercase text-[var(--color-coral-btn)]">
-              <ScissorsDoodle className="size-4 text-[var(--color-cherry)]" />
+            <p className="inline-flex items-center gap-1.5 text-[11px] font-bold tracking-[0.16em] uppercase text-[var(--color-orchid-hover)]">
+              <ScissorsDoodle className="size-4 text-[var(--color-deep-violet)]" />
               <span>
                 {STUDIO_INFO.brand} · {STUDIO_INFO.subtitle}
               </span>
             </p>
             <h2
               id="booking-drawer-title"
-              className="font-display mt-1 text-4xl font-bold leading-none text-[var(--color-cherry)]"
+              className="font-display mt-1 text-4xl font-bold leading-none text-[var(--color-deep-violet)]"
             >
               Reserve Your Chair
             </h2>
@@ -187,7 +187,7 @@ export function BookingDrawer({
             type="button"
             onClick={onClose}
             aria-label="Close reservation panel"
-            className="salon-control flex size-11 cursor-pointer items-center justify-center rounded-full border border-[var(--color-border-strong)] bg-[var(--color-cream)] text-[var(--color-cherry)] hover:border-[var(--color-coral)] hover:bg-[var(--color-petal-tint)]"
+            className="salon-control flex size-11 cursor-pointer items-center justify-center rounded-full border border-[var(--color-border-strong)] bg-[var(--color-soft-white)] text-[var(--color-deep-violet)] hover:border-[var(--color-orchid)] hover:bg-[var(--color-baby-pink)]"
           >
             <svg
               viewBox="0 0 24 24"
@@ -207,21 +207,23 @@ export function BookingDrawer({
 
         {status === 'confirmed' ? (
           <div className="mt-8 flex flex-1 flex-col justify-between">
-            <div className="rounded-2xl border border-[var(--color-teal)]/25 bg-[var(--color-success-tint)] p-6">
-              <p className="text-xs font-bold tracking-[0.16em] uppercase text-[var(--color-teal)]">
+            <div className="rounded-2xl border border-[var(--color-orchid)]/30 bg-[var(--color-light-lilac)] p-6">
+              <p className="text-xs font-bold tracking-[0.16em] uppercase text-[var(--color-orchid-hover)]">
                 Reservation Requested
               </p>
-              <h3 className="font-display mt-2 text-3xl font-bold text-[var(--color-cherry)]">
+              <h3 className="font-display mt-2 text-3xl font-bold text-[var(--color-deep-violet)]">
                 We’ll see you, {guestName.trim()}
               </h3>
               <p className="mt-2 text-sm leading-relaxed text-[var(--color-ink-muted)]">
                 Reference{' '}
-                <strong className="tabular-nums text-[var(--color-cherry)]">{bookingCode}</strong>{' '}
+                <strong className="tabular-nums text-[var(--color-deep-violet)]">
+                  {bookingCode}
+                </strong>{' '}
                 is noted for <strong>{selectedService.name}</strong> ({guestCount}{' '}
                 {guestCount === 1 ? 'guest' : 'guests'}) on <strong>{date}</strong> at{' '}
                 <strong>{timeSlot}</strong> with <strong>{preferredStylist}</strong>.
               </p>
-              <p className="mt-4 border-t border-[var(--color-teal)]/20 pt-3 text-xs text-[var(--color-ink-muted)]">
+              <p className="mt-4 border-t border-[var(--color-border)] pt-3 text-xs text-[var(--color-ink-muted)]">
                 Need an instant change? Call {STUDIO_INFO.phone} or share this request directly on
                 WhatsApp below.
               </p>
@@ -232,7 +234,7 @@ export function BookingDrawer({
                 href={whatsappSummaryUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="salon-control flex min-h-[48px] w-full items-center justify-center rounded-full bg-[var(--color-coral-btn)] px-4 text-xs font-bold tracking-[0.1em] uppercase text-[var(--color-cream)] hover:bg-[var(--color-coral-deep)]"
+                className="salon-control flex min-h-[48px] w-full items-center justify-center rounded-full bg-[var(--color-orchid)] px-4 text-xs font-bold tracking-[0.1em] uppercase text-[var(--color-soft-white)] hover:bg-[var(--color-deep-plum)]"
               >
                 Send Confirmation via WhatsApp
               </a>
@@ -240,14 +242,14 @@ export function BookingDrawer({
                 <button
                   type="button"
                   onClick={resetForm}
-                  className="salon-control min-h-[44px] flex-1 cursor-pointer rounded-full border border-[var(--color-border-strong)] bg-[var(--color-cream)] px-4 text-xs font-bold uppercase text-[var(--color-cherry)] hover:border-[var(--color-coral)]"
+                  className="salon-control min-h-[44px] flex-1 cursor-pointer rounded-full border border-[var(--color-border-strong)] bg-[var(--color-soft-white)] px-4 text-xs font-bold uppercase text-[var(--color-deep-violet)] hover:border-[var(--color-orchid)]"
                 >
                   Book Another
                 </button>
                 <button
                   type="button"
                   onClick={onClose}
-                  className="salon-control min-h-[44px] flex-1 cursor-pointer rounded-full border border-[var(--color-border)] bg-transparent px-4 text-xs font-bold uppercase text-[var(--color-cherry)] hover:border-[var(--color-cherry)]"
+                  className="salon-control min-h-[44px] flex-1 cursor-pointer rounded-full border border-[var(--color-border)] bg-transparent px-4 text-xs font-bold uppercase text-[var(--color-deep-violet)] hover:border-[var(--color-deep-violet)]"
                 >
                   Done
                 </button>
@@ -279,7 +281,7 @@ export function BookingDrawer({
                   const found = SALON_SERVICES.find((s) => s.id === e.target.value);
                   if (found) onSelectService(found);
                 }}
-                className="salon-control mt-1.5 min-h-[44px] w-full rounded-xl border border-[var(--color-border-strong)] bg-[var(--color-cream)] px-3 text-sm font-medium text-[var(--color-cherry)]"
+                className="salon-control mt-1.5 min-h-[44px] w-full rounded-xl border border-[var(--color-border-strong)] bg-[var(--color-soft-white)] px-3 text-sm font-medium text-[var(--color-deep-violet)]"
               >
                 {SALON_SERVICES.map((service) => (
                   <option key={service.id} value={service.id}>
@@ -303,7 +305,7 @@ export function BookingDrawer({
                   min={todayIso}
                   value={date}
                   onChange={(e) => setDate(e.target.value)}
-                  className="salon-control mt-1.5 min-h-[44px] w-full rounded-xl border border-[var(--color-border-strong)] bg-[var(--color-cream)] px-3 text-sm text-[var(--color-cherry)]"
+                  className="salon-control mt-1.5 min-h-[44px] w-full rounded-xl border border-[var(--color-border-strong)] bg-[var(--color-soft-white)] px-3 text-sm text-[var(--color-deep-violet)]"
                 />
               </div>
 
@@ -318,7 +320,7 @@ export function BookingDrawer({
                   id="booking-guests"
                   value={guestCount}
                   onChange={(e) => onChangeGuestCount(Number(e.target.value))}
-                  className="salon-control mt-1.5 min-h-[44px] w-full rounded-xl border border-[var(--color-border-strong)] bg-[var(--color-cream)] px-3 text-sm text-[var(--color-cherry)]"
+                  className="salon-control mt-1.5 min-h-[44px] w-full rounded-xl border border-[var(--color-border-strong)] bg-[var(--color-soft-white)] px-3 text-sm text-[var(--color-deep-violet)]"
                 >
                   {[1, 2, 3, 4].map((count) => (
                     <option key={count} value={count}>
@@ -346,7 +348,7 @@ export function BookingDrawer({
                 id="booking-stylist"
                 value={preferredStylist}
                 onChange={(e) => setPreferredStylist(e.target.value)}
-                className="salon-control mt-1.5 min-h-[44px] w-full rounded-xl border border-[var(--color-border-strong)] bg-[var(--color-cream)] px-3 text-sm text-[var(--color-cherry)]"
+                className="salon-control mt-1.5 min-h-[44px] w-full rounded-xl border border-[var(--color-border-strong)] bg-[var(--color-soft-white)] px-3 text-sm text-[var(--color-deep-violet)]"
               >
                 <option value="Any Available Specialist">Any Available Specialist</option>
                 {STYLIST_TEAM.map((member) => (
@@ -370,8 +372,8 @@ export function BookingDrawer({
                     className={cn(
                       'salon-control min-h-[44px] cursor-pointer rounded-full border px-2 text-xs font-bold',
                       timeSlot === slot
-                        ? 'border-[var(--color-coral-btn)] bg-[var(--color-coral-btn)] text-[var(--color-cream)]'
-                        : 'border-[var(--color-border)] bg-[var(--color-cream)] text-[var(--color-cherry)] hover:border-[var(--color-coral)]',
+                        ? 'border-[var(--color-orchid)] bg-[var(--color-orchid)] text-[var(--color-soft-white)]'
+                        : 'border-[var(--color-border)] bg-[var(--color-soft-white)] text-[var(--color-deep-violet)] hover:border-[var(--color-orchid)]',
                     )}
                   >
                     {slot}
@@ -393,7 +395,7 @@ export function BookingDrawer({
                 placeholder="e.g., Aarav Kulkarni"
                 value={guestName}
                 onChange={(e) => setGuestName(e.target.value)}
-                className="salon-control mt-1.5 min-h-[44px] w-full rounded-xl border border-[var(--color-border-strong)] bg-[var(--color-cream)] px-3 text-sm text-[var(--color-cherry)] placeholder:text-[var(--color-ink-subtle)]"
+                className="salon-control mt-1.5 min-h-[44px] w-full rounded-xl border border-[var(--color-border-strong)] bg-[var(--color-soft-white)] px-3 text-sm text-[var(--color-deep-violet)] placeholder:text-[var(--color-ink-subtle)]"
               />
             </div>
 
@@ -410,7 +412,7 @@ export function BookingDrawer({
                 placeholder="+91 98200 00000"
                 value={phone}
                 onChange={(e) => setPhone(e.target.value)}
-                className="salon-control mt-1.5 min-h-[44px] w-full rounded-xl border border-[var(--color-border-strong)] bg-[var(--color-cream)] px-3 text-sm text-[var(--color-cherry)] placeholder:text-[var(--color-ink-subtle)]"
+                className="salon-control mt-1.5 min-h-[44px] w-full rounded-xl border border-[var(--color-border-strong)] bg-[var(--color-soft-white)] px-3 text-sm text-[var(--color-deep-violet)] placeholder:text-[var(--color-ink-subtle)]"
               />
             </div>
 
@@ -427,7 +429,7 @@ export function BookingDrawer({
                 placeholder="Hair texture, bridal trial date, or child age"
                 value={notes}
                 onChange={(e) => setNotes(e.target.value)}
-                className="salon-control mt-1.5 w-full rounded-xl border border-[var(--color-border-strong)] bg-[var(--color-cream)] p-3 text-sm text-[var(--color-cherry)] placeholder:text-[var(--color-ink-subtle)]"
+                className="salon-control mt-1.5 w-full rounded-xl border border-[var(--color-border-strong)] bg-[var(--color-soft-white)] p-3 text-sm text-[var(--color-deep-violet)] placeholder:text-[var(--color-ink-subtle)]"
               />
             </div>
 
@@ -436,14 +438,14 @@ export function BookingDrawer({
                 <span className="text-xs font-semibold text-[var(--color-ink-muted)]">
                   Estimated Total
                 </span>
-                <span className="font-display text-3xl font-bold tabular-nums text-[var(--color-cherry)]">
+                <span className="font-display text-3xl font-bold tabular-nums text-[var(--color-deep-violet)]">
                   ₹{totalPrice.toLocaleString('en-IN')}
                 </span>
               </div>
               <button
                 type="submit"
                 disabled={status === 'submitting'}
-                className="salon-control flex min-h-[48px] w-full cursor-pointer items-center justify-center rounded-full bg-[var(--color-coral-btn)] px-6 text-xs font-bold tracking-[0.1em] uppercase text-[var(--color-cream)] hover:bg-[var(--color-coral-deep)] disabled:cursor-wait disabled:opacity-65"
+                className="salon-control flex min-h-[48px] w-full cursor-pointer items-center justify-center rounded-full bg-[var(--color-orchid)] px-6 text-xs font-bold tracking-[0.1em] uppercase text-[var(--color-soft-white)] hover:bg-[var(--color-deep-plum)] disabled:cursor-wait disabled:opacity-65"
               >
                 {status === 'submitting' ? 'Confirming Chair…' : 'Request Appointment'}
               </button>

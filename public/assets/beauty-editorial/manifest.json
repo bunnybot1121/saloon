@@ -1,0 +1,383 @@
+{
+  "assets": [
+    {
+      "filename": "/assets/beauty-editorial/brushstrokes/brushstroke-pink.webp",
+      "category": "brushstrokes",
+      "dimensions": "977x478",
+      "transparent": true,
+      "section": "Opening Intro & Transitions",
+      "placement": "Animated brush sweep & pink wash reveal",
+      "animation": "Progressive clip/mask path reveal along organic B\u00e9zier stroke"
+    },
+    {
+      "filename": "/assets/beauty-editorial/brushstrokes/brushstroke-lavender.webp",
+      "category": "brushstrokes",
+      "dimensions": "925x399",
+      "transparent": true,
+      "section": "Opening Intro & Services",
+      "placement": "Primary diagonal brush reveal & underline highlight",
+      "animation": "Progressive clip/mask path reveal along organic B\u00e9zier stroke"
+    },
+    {
+      "filename": "/assets/beauty-editorial/watercolor/watercolor-clouds-dual.webp",
+      "category": "watercolor",
+      "dimensions": "1022x763",
+      "transparent": true,
+      "section": "Hero & Global Canvas",
+      "placement": "Stationary organic lavender and baby-pink cloud atmosphere",
+      "animation": "Stationary atmosphere layer"
+    },
+    {
+      "filename": "/assets/beauty-editorial/watercolor/watercolor-cloud-lavender.webp",
+      "category": "watercolor",
+      "dimensions": "1022x427",
+      "transparent": true,
+      "section": "Services & Testimonials",
+      "placement": "Upper dreamy lavender cloud wash",
+      "animation": "Stationary cloud backdrop"
+    },
+    {
+      "filename": "/assets/beauty-editorial/watercolor/watercolor-cloud-pink.webp",
+      "category": "watercolor",
+      "dimensions": "1022x428",
+      "transparent": true,
+      "section": "Welcome & Gallery",
+      "placement": "Soft baby-pink cloud wash",
+      "animation": "Soft section cloud wash"
+    },
+    {
+      "filename": "/assets/beauty-editorial/portraits/portrait-flowing-hair.webp",
+      "category": "portraits",
+      "dimensions": "610x871",
+      "transparent": true,
+      "section": "Services Menu",
+      "placement": "Right/left beside interactive Beauty Menu",
+      "animation": "Soft organic mask reveal on scroll"
+    },
+    {
+      "filename": "/assets/beauty-editorial/portraits/portrait-sophisticated-updo.webp",
+      "category": "portraits",
+      "dimensions": "649x950",
+      "transparent": true,
+      "section": "Welcome Section",
+      "placement": "Asymmetric right/left editorial portrait",
+      "animation": "Soft organic mask reveal on scroll"
+    },
+    {
+      "filename": "/assets/beauty-editorial/portraits/portrait-editorial-glam.webp",
+      "category": "portraits",
+      "dimensions": "578x779",
+      "transparent": true,
+      "section": "Appointment Finale",
+      "placement": "Soft beauty editorial portrait beside booking CTA",
+      "animation": "Soft organic mask reveal on scroll"
+    },
+    {
+      "filename": "/assets/beauty-editorial/portraits/portrait-side-profile.webp",
+      "category": "portraits",
+      "dimensions": "515x957",
+      "transparent": true,
+      "section": "Salon Experience",
+      "placement": "Graceful female side profile representing relaxation & self-care",
+      "animation": "Soft organic mask reveal on scroll"
+    },
+    {
+      "filename": "/assets/beauty-editorial/flowers/lily-lavender-bouquet.webp",
+      "category": "flowers",
+      "dimensions": "783x847",
+      "transparent": true,
+      "section": "Hero, Welcome & Appointment",
+      "placement": "Hand-painted pink lilies and lavender botanical cluster",
+      "animation": "Gentle floral reveal & subtle parallax"
+    },
+    {
+      "filename": "/assets/beauty-editorial/beauty-tools/scissors-ribbon.webp",
+      "category": "beauty-tools",
+      "dimensions": "306x464",
+      "transparent": true,
+      "section": "Hero & Haircuts",
+      "placement": "Gold scissors tied with pink satin ribbon bow",
+      "animation": "Subtle tilt on hover"
+    },
+    {
+      "filename": "/assets/beauty-editorial/beauty-tools/vanity-mirror-lily.webp",
+      "category": "beauty-tools",
+      "dimensions": "302x485",
+      "transparent": true,
+      "section": "Salon Experience",
+      "placement": "Ornate gold vanity mirror with pink lily",
+      "animation": "Subtle parallax reveal"
+    },
+    {
+      "filename": "/assets/beauty-editorial/beauty-tools/salon-chair-towel.webp",
+      "category": "beauty-tools",
+      "dimensions": "346x438",
+      "transparent": true,
+      "section": "Appointment & Experience",
+      "placement": "Quilted blush & brass salon chair with lavender towel",
+      "animation": "Gentle reveal beside CTA"
+    },
+    {
+      "filename": "/assets/beauty-editorial/beauty-tools/hairdryer-lavender.webp",
+      "category": "beauty-tools",
+      "dimensions": "328x393",
+      "transparent": true,
+      "section": "Services \u2014 Haircuts & Blowout",
+      "placement": "Pastel lavender hairdryer illustration",
+      "animation": "Fade in with category focus"
+    },
+    {
+      "filename": "/assets/beauty-editorial/beauty-tools/comb-brush-ribbon.webp",
+      "category": "beauty-tools",
+      "dimensions": "310x390",
+      "transparent": true,
+      "section": "Services \u2014 Colour & Styling",
+      "placement": "Wooden comb & round brush tied with pink ribbon",
+      "animation": "Soft category reveal"
+    },
+    {
+      "filename": "/assets/beauty-editorial/beauty-tools/cosmetic-perfume-lavender.webp",
+      "category": "beauty-tools",
+      "dimensions": "345x370",
+      "transparent": true,
+      "section": "Services \u2014 Bridal & Botanical Spa",
+      "placement": "Crystal rose perfume bottle & serum with lavender sprig",
+      "animation": "Reveal on bridal/spa focus"
+    },
+    {
+      "filename": "/assets/beauty-editorial/stickers/a-little-self-love.webp",
+      "category": "stickers",
+      "dimensions": "320x176",
+      "transparent": true,
+      "section": "Editorial Section & Walkthrough Overlays",
+      "placement": "Die-cut scrapbook sticker accent",
+      "animation": "Subtle scroll-synchronized tilt and gentle entrance"
+    },
+    {
+      "filename": "/assets/beauty-editorial/stickers/beauty-begins-with-you.webp",
+      "category": "stickers",
+      "dimensions": "281x191",
+      "transparent": true,
+      "section": "Editorial Section & Walkthrough Overlays",
+      "placement": "Die-cut scrapbook sticker accent",
+      "animation": "Subtle scroll-synchronized tilt and gentle entrance"
+    },
+    {
+      "filename": "/assets/beauty-editorial/stickers/book-your-chair-oval.webp",
+      "category": "stickers",
+      "dimensions": "293x211",
+      "transparent": true,
+      "section": "Editorial Section & Walkthrough Overlays",
+      "placement": "Die-cut scrapbook sticker accent",
+      "animation": "Subtle scroll-synchronized tilt and gentle entrance"
+    },
+    {
+      "filename": "/assets/beauty-editorial/stickers/book-your-chair-ribbon.webp",
+      "category": "stickers",
+      "dimensions": "266x107",
+      "transparent": true,
+      "section": "Editorial Section & Walkthrough Overlays",
+      "placement": "Die-cut scrapbook sticker accent",
+      "animation": "Subtle scroll-synchronized tilt and gentle entrance"
+    },
+    {
+      "filename": "/assets/beauty-editorial/stickers/confidence-looks-good.webp",
+      "category": "stickers",
+      "dimensions": "296x163",
+      "transparent": true,
+      "section": "Editorial Section & Walkthrough Overlays",
+      "placement": "Die-cut scrapbook sticker accent",
+      "animation": "Subtle scroll-synchronized tilt and gentle entrance"
+    },
+    {
+      "filename": "/assets/beauty-editorial/stickers/customer-favorites.webp",
+      "category": "stickers",
+      "dimensions": "301x149",
+      "transparent": true,
+      "section": "Editorial Section & Walkthrough Overlays",
+      "placement": "Die-cut scrapbook sticker accent",
+      "animation": "Subtle scroll-synchronized tilt and gentle entrance"
+    },
+    {
+      "filename": "/assets/beauty-editorial/stickers/explore-now.webp",
+      "category": "stickers",
+      "dimensions": "271x81",
+      "transparent": true,
+      "section": "Editorial Section & Walkthrough Overlays",
+      "placement": "Die-cut scrapbook sticker accent",
+      "animation": "Subtle scroll-synchronized tilt and gentle entrance"
+    },
+    {
+      "filename": "/assets/beauty-editorial/stickers/glam-day.webp",
+      "category": "stickers",
+      "dimensions": "253x119",
+      "transparent": true,
+      "section": "Editorial Section & Walkthrough Overlays",
+      "placement": "Die-cut scrapbook sticker accent",
+      "animation": "Subtle scroll-synchronized tilt and gentle entrance"
+    },
+    {
+      "filename": "/assets/beauty-editorial/stickers/good-hair-day.webp",
+      "category": "stickers",
+      "dimensions": "231x250",
+      "transparent": true,
+      "section": "Editorial Section & Walkthrough Overlays",
+      "placement": "Die-cut scrapbook sticker accent",
+      "animation": "Subtle scroll-synchronized tilt and gentle entrance"
+    },
+    {
+      "filename": "/assets/beauty-editorial/stickers/hairdryer-sticker.webp",
+      "category": "stickers",
+      "dimensions": "151x183",
+      "transparent": true,
+      "section": "Editorial Section & Walkthrough Overlays",
+      "placement": "Die-cut scrapbook sticker accent",
+      "animation": "Subtle scroll-synchronized tilt and gentle entrance"
+    },
+    {
+      "filename": "/assets/beauty-editorial/stickers/made-for-you.webp",
+      "category": "stickers",
+      "dimensions": "294x118",
+      "transparent": true,
+      "section": "Editorial Section & Walkthrough Overlays",
+      "placement": "Die-cut scrapbook sticker accent",
+      "animation": "Subtle scroll-synchronized tilt and gentle entrance"
+    },
+    {
+      "filename": "/assets/beauty-editorial/stickers/make-time-for-you.webp",
+      "category": "stickers",
+      "dimensions": "269x191",
+      "transparent": true,
+      "section": "Editorial Section & Walkthrough Overlays",
+      "placement": "Die-cut scrapbook sticker accent",
+      "animation": "Subtle scroll-synchronized tilt and gentle entrance"
+    },
+    {
+      "filename": "/assets/beauty-editorial/stickers/new-arrivals.webp",
+      "category": "stickers",
+      "dimensions": "244x240",
+      "transparent": true,
+      "section": "Editorial Section & Walkthrough Overlays",
+      "placement": "Die-cut scrapbook sticker accent",
+      "animation": "Subtle scroll-synchronized tilt and gentle entrance"
+    },
+    {
+      "filename": "/assets/beauty-editorial/stickers/our-services-arrow.webp",
+      "category": "stickers",
+      "dimensions": "238x172",
+      "transparent": true,
+      "section": "Editorial Section & Walkthrough Overlays",
+      "placement": "Die-cut scrapbook sticker accent",
+      "animation": "Subtle scroll-synchronized tilt and gentle entrance"
+    },
+    {
+      "filename": "/assets/beauty-editorial/stickers/perfume-sticker.webp",
+      "category": "stickers",
+      "dimensions": "148x154",
+      "transparent": true,
+      "section": "Editorial Section & Walkthrough Overlays",
+      "placement": "Die-cut scrapbook sticker accent",
+      "animation": "Subtle scroll-synchronized tilt and gentle entrance"
+    },
+    {
+      "filename": "/assets/beauty-editorial/stickers/popular-choice.webp",
+      "category": "stickers",
+      "dimensions": "210x217",
+      "transparent": true,
+      "section": "Editorial Section & Walkthrough Overlays",
+      "placement": "Die-cut scrapbook sticker accent",
+      "animation": "Subtle scroll-synchronized tilt and gentle entrance"
+    },
+    {
+      "filename": "/assets/beauty-editorial/stickers/refresh-restyle-renew.webp",
+      "category": "stickers",
+      "dimensions": "328x120",
+      "transparent": true,
+      "section": "Editorial Section & Walkthrough Overlays",
+      "placement": "Die-cut scrapbook sticker accent",
+      "animation": "Subtle scroll-synchronized tilt and gentle entrance"
+    },
+    {
+      "filename": "/assets/beauty-editorial/stickers/salon-chair-sticker.webp",
+      "category": "stickers",
+      "dimensions": "190x209",
+      "transparent": true,
+      "section": "Editorial Section & Walkthrough Overlays",
+      "placement": "Die-cut scrapbook sticker accent",
+      "animation": "Subtle scroll-synchronized tilt and gentle entrance"
+    },
+    {
+      "filename": "/assets/beauty-editorial/stickers/salon-experience.webp",
+      "category": "stickers",
+      "dimensions": "304x181",
+      "transparent": true,
+      "section": "Editorial Section & Walkthrough Overlays",
+      "placement": "Die-cut scrapbook sticker accent",
+      "animation": "Subtle scroll-synchronized tilt and gentle entrance"
+    },
+    {
+      "filename": "/assets/beauty-editorial/stickers/self-care-time.webp",
+      "category": "stickers",
+      "dimensions": "214x182",
+      "transparent": true,
+      "section": "Editorial Section & Walkthrough Overlays",
+      "placement": "Die-cut scrapbook sticker accent",
+      "animation": "Subtle scroll-synchronized tilt and gentle entrance"
+    },
+    {
+      "filename": "/assets/beauty-editorial/stickers/sparkles-cluster.webp",
+      "category": "stickers",
+      "dimensions": "116x100",
+      "transparent": true,
+      "section": "Editorial Section & Walkthrough Overlays",
+      "placement": "Die-cut scrapbook sticker accent",
+      "animation": "Subtle scroll-synchronized tilt and gentle entrance"
+    },
+    {
+      "filename": "/assets/beauty-editorial/stickers/special-care.webp",
+      "category": "stickers",
+      "dimensions": "250x159",
+      "transparent": true,
+      "section": "Editorial Section & Walkthrough Overlays",
+      "placement": "Die-cut scrapbook sticker accent",
+      "animation": "Subtle scroll-synchronized tilt and gentle entrance"
+    },
+    {
+      "filename": "/assets/beauty-editorial/stickers/swirl-arrow-rose.webp",
+      "category": "stickers",
+      "dimensions": "175x52",
+      "transparent": true,
+      "section": "Editorial Section & Walkthrough Overlays",
+      "placement": "Die-cut scrapbook sticker accent",
+      "animation": "Subtle scroll-synchronized tilt and gentle entrance"
+    },
+    {
+      "filename": "/assets/beauty-editorial/stickers/your-beauty-edit.webp",
+      "category": "stickers",
+      "dimensions": "204x218",
+      "transparent": true,
+      "section": "Editorial Section & Walkthrough Overlays",
+      "placement": "Die-cut scrapbook sticker accent",
+      "animation": "Subtle scroll-synchronized tilt and gentle entrance"
+    },
+    {
+      "filename": "/assets/beauty-editorial/stickers/your-beauty-space.webp",
+      "category": "stickers",
+      "dimensions": "170x167",
+      "transparent": true,
+      "section": "Editorial Section & Walkthrough Overlays",
+      "placement": "Die-cut scrapbook sticker accent",
+      "animation": "Subtle scroll-synchronized tilt and gentle entrance"
+    },
+    {
+      "filename": "/assets/beauty-editorial/stickers/your-moment-lm-studio.webp",
+      "category": "stickers",
+      "dimensions": "234x164",
+      "transparent": true,
+      "section": "Editorial Section & Walkthrough Overlays",
+      "placement": "Die-cut scrapbook sticker accent",
+      "animation": "Subtle scroll-synchronized tilt and gentle entrance"
+    }
+  ],
+  "total": 42
+}

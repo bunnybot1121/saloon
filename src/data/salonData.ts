@@ -101,9 +101,9 @@ export const SHOWCASE_STOPS: ShowcaseStop[] = [
     label: 'Exterior',
     progress: 0.0,
     headlineLead: 'Good hair.',
-    headlineAccent: 'Good mood. More you.',
+    headlineAccent: 'Good mood.',
     detail:
-      'A sunlit family hair, bridal & botanical scalp studio on Mira Road — crafted with warmth and unhurried scissor precision.',
+      'A sunlit family hair, bridal & botanical scalp studio on Mira Road — crafted for your everyday confidence.',
   },
   {
     id: 'beat-approach',
@@ -116,39 +116,39 @@ export const SHOWCASE_STOPS: ShowcaseStop[] = [
   },
   {
     id: 'beat-entrance',
-    label: 'Threshold',
+    label: 'Arrival',
     progress: 0.36,
-    headlineLead: 'Leave the outside',
-    headlineAccent: 'world behind.',
+    headlineLead: 'Beauty begins',
+    headlineAccent: 'with you.',
     detail:
       'Cross our arched glass doorway into gentle cedarwood scent, soft acoustics, and personal hospitality.',
   },
   {
     id: 'beat-interior',
-    label: 'Confidence',
+    label: 'Your Time',
     progress: 0.56,
-    headlineLead: 'A chair reserved',
-    headlineAccent: 'for your confidence.',
+    headlineLead: 'A little time,',
+    headlineAccent: 'entirely yours.',
     detail:
       'Unhurried consultations, attentive listening, and spacious styling bays welcoming every generation.',
   },
   {
     id: 'beat-stations',
-    label: 'Your Time',
+    label: 'Confidence',
     progress: 0.74,
-    headlineLead: 'A little time,',
-    headlineAccent: 'entirely yours.',
+    headlineLead: 'Confidence looks',
+    headlineAccent: 'good on you.',
     detail:
       'True-tone sconces and scalloped mirrors made for luminous colour, bridal calm, and effortless cuts.',
   },
   {
     id: 'beat-settled',
-    label: 'Ready',
+    label: 'Book',
     progress: 0.9,
-    headlineLead: 'Ready for your',
-    headlineAccent: 'good hair day?',
+    headlineLead: 'Your next good hair day',
+    headlineAccent: 'starts here.',
     detail:
-      'Pick a signature treatment and guest count below to reserve your visit in seconds.',
+      'Pick a signature treatment and guest count below to reserve your chair in seconds.',
   },
 ];
 

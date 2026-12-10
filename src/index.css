@@ -4,8 +4,8 @@
 @layer base {
   html,
   body {
-    background-color: var(--color-cream);
-    color: var(--color-ink);
+    background-color: var(--color-soft-white);
+    color: var(--color-deep-violet);
     font-family: var(--font-sans);
     overflow-x: clip;
     -webkit-font-smoothing: antialiased;
@@ -17,7 +17,10 @@
   h3,
   .font-display {
     font-family: var(--font-display);
-    font-variation-settings: "SOFT" 40, "WONK" 1;
+  }
+
+  .font-italic {
+    font-family: var(--font-italic);
   }
 
   .heading-hero {
@@ -30,6 +33,10 @@
 
   .heading-section {
     font-size: var(--text-section);
+  }
+
+  .heading-secondary {
+    font-size: var(--text-secondary);
   }
 
   .heading-service {
@@ -45,32 +52,32 @@
   }
 
   ::selection {
-    background-color: var(--color-coral);
-    color: var(--color-cream);
+    background-color: var(--color-orchid);
+    color: var(--color-soft-white);
   }
 
   :focus-visible {
-    outline: 2px solid var(--color-coral);
+    outline: 2px solid var(--color-orchid);
     outline-offset: 3px;
   }
 }
 
-/* Fixed non-moving watercolor alpha mask applied strictly to the Zone C clipping viewport */
+/* Protected non-moving watercolor alpha mask applied strictly to Zone C viewport */
 .cinematic-viewport-mask {
   -webkit-mask-image:
     linear-gradient(
       to right,
       rgba(0, 0, 0, 0) 0%,
-      rgba(0, 0, 0, 0.72) 6%,
-      rgba(0, 0, 0, 1) 14%,
-      rgba(0, 0, 0, 1) 93%,
+      rgba(0, 0, 0, 0.72) 7%,
+      rgba(0, 0, 0, 1) 15%,
+      rgba(0, 0, 0, 1) 92%,
       rgba(0, 0, 0, 0) 100%
     ),
     linear-gradient(
       to bottom,
       rgba(0, 0, 0, 0) 0%,
-      rgba(0, 0, 0, 1) 6%,
-      rgba(0, 0, 0, 1) 92%,
+      rgba(0, 0, 0, 1) 7%,
+      rgba(0, 0, 0, 1) 91%,
       rgba(0, 0, 0, 0) 100%
     );
   -webkit-mask-composite: source-in;
@@ -78,22 +85,22 @@
     linear-gradient(
       to right,
       rgba(0, 0, 0, 0) 0%,
-      rgba(0, 0, 0, 0.72) 6%,
-      rgba(0, 0, 0, 1) 14%,
-      rgba(0, 0, 0, 1) 93%,
+      rgba(0, 0, 0, 0.72) 7%,
+      rgba(0, 0, 0, 1) 15%,
+      rgba(0, 0, 0, 1) 92%,
       rgba(0, 0, 0, 0) 100%
     ),
     linear-gradient(
       to bottom,
       rgba(0, 0, 0, 0) 0%,
-      rgba(0, 0, 0, 1) 6%,
-      rgba(0, 0, 0, 1) 92%,
+      rgba(0, 0, 0, 1) 7%,
+      rgba(0, 0, 0, 1) 91%,
       rgba(0, 0, 0, 0) 100%
     );
   mask-composite: intersect;
 }
 
-@media (max-width: 1023px) {
+@media (max-width: 767px) {
   .cinematic-viewport-mask {
     -webkit-mask-image: linear-gradient(
       to bottom,
@@ -108,6 +115,12 @@
       rgba(0, 0, 0, 0) 100%
     );
   }
+}
+
+/* Soft watercolor paper grain texture pattern (non-gradient organic overlay) */
+.watercolor-paper-grain {
+  background-image: radial-gradient(rgba(48, 36, 63, 0.025) 1px, transparent 0);
+  background-size: 22px 22px;
 }
 
 /* Animated editorial link underline */
@@ -148,63 +161,8 @@
 
 /* Selective organic arch framing */
 .mask-arch {
-  border-radius: 50% 50% var(--radius-frame) var(--radius-frame) / 36% 36% var(--radius-frame) var(--radius-frame);
-}
-
-/* Full-screen Color-Wash Entrance animations (total ~1.55s) */
-@keyframes coralWashSweep {
-  0% {
-    transform: translate3d(0, 0%, 0);
-  }
-  42% {
-    transform: translate3d(0, 0%, 0);
-  }
-  100% {
-    transform: translate3d(0, -108%, 0);
-  }
-}
-
-@keyframes butterWashSweep {
-  0% {
-    transform: translate3d(0, 0%, 0);
-  }
-  52% {
-    transform: translate3d(0, 0%, 0);
-  }
-  100% {
-    transform: translate3d(0, -108%, 0);
-  }
-}
-
-@keyframes washWordmark {
-  0% {
-    opacity: 0;
-    transform: translate3d(0, 14px, 0);
-  }
-  25% {
-    opacity: 1;
-    transform: translate3d(0, 0, 0);
-  }
-  65% {
-    opacity: 1;
-    transform: translate3d(0, 0, 0);
-  }
-  100% {
-    opacity: 0;
-    transform: translate3d(0, -16px, 0);
-  }
-}
-
-.animate-coral-wash {
-  animation: coralWashSweep 1.45s var(--ease-editorial) forwards;
-}
-
-.animate-butter-wash {
-  animation: butterWashSweep 1.55s var(--ease-editorial) forwards;
-}
-
-.animate-wash-wordmark {
-  animation: washWordmark 1.25s var(--ease-editorial) forwards;
+  border-radius: 50% 50% var(--radius-frame) var(--radius-frame) /
+    36% 36% var(--radius-frame) var(--radius-frame);
 }
 
 @keyframes marqueeScroll {
@@ -217,18 +175,112 @@
 }
 
 .animate-marquee {
-  animation: marqueeScroll 34s linear infinite;
+  animation: marqueeScroll 36s linear infinite;
 }
 
 .animate-marquee:hover {
   animation-play-state: paused;
 }
 
+/* Opening Rotating Color-Paint & Watercolor Brush Intro Animations (~2.0s) */
+@keyframes introPaintSwipeRight {
+  0% {
+    opacity: 0;
+    clip-path: inset(0 100% 0 0);
+    transform: translate3d(-24px, 10px, 0) scale(0.96);
+  }
+  20% {
+    opacity: 0.95;
+  }
+  100% {
+    opacity: 0.9;
+    clip-path: inset(0 0% 0 0);
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+@keyframes introPaintSwipeLeft {
+  0% {
+    opacity: 0;
+    clip-path: inset(0 0 0 100%);
+    transform: translate3d(24px, -8px, 0) scale(0.96);
+  }
+  25% {
+    opacity: 0.9;
+  }
+  100% {
+    opacity: 0.85;
+    clip-path: inset(0 0 0 0%);
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+@keyframes introSignatureMotion {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 14px, 0) scale(0.97);
+  }
+  22% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  66% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: translate3d(0, -18px, 0) scale(0.98);
+  }
+}
+
+@keyframes introCurtainLiftPrimary {
+  0%,
+  46% {
+    transform: translate3d(0, 0%, 0);
+  }
+  100% {
+    transform: translate3d(0, -116%, 0);
+  }
+}
+
+@keyframes introCurtainLiftSecondary {
+  0%,
+  54% {
+    transform: translate3d(0, 0%, 0);
+  }
+  100% {
+    transform: translate3d(0, -116%, 0);
+  }
+}
+
+.intro-stroke-right {
+  animation: introPaintSwipeRight 0.78s var(--ease-editorial) 0.12s both;
+}
+
+.intro-stroke-left {
+  animation: introPaintSwipeLeft 0.78s var(--ease-editorial) 0.34s both;
+}
+
+.intro-signature {
+  animation: introSignatureMotion 1.38s var(--ease-editorial) both;
+}
+
+.intro-curtain-primary {
+  animation: introCurtainLiftPrimary 1.72s cubic-bezier(0.76, 0, 0.24, 1) forwards;
+}
+
+.intro-curtain-secondary {
+  animation: introCurtainLiftSecondary 1.9s cubic-bezier(0.76, 0, 0.24, 1) forwards;
+}
+
 @media (prefers-reduced-motion: reduce) {
   .animate-marquee,
-  .animate-coral-wash,
-  .animate-butter-wash,
-  .animate-wash-wordmark {
+  .intro-stroke-right,
+  .intro-stroke-left,
+  .intro-signature,
+  .intro-curtain-primary,
+  .intro-curtain-secondary {
     animation: none !important;
   }
 
