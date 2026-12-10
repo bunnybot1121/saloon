@@ -12,7 +12,6 @@ import { StudioTeamSection } from './components/StudioTeamSection';
 import { TestimonialsSection } from './components/TestimonialsSection';
 import { VisitSection } from './components/VisitSection';
 import { WalkthroughSection } from './components/WalkthroughSection';
-import { WatercolorSectionTransition } from './components/WatercolorBackground';
 import { WatercolorBrushIntro } from './components/WatercolorBrushIntro';
 import { WelcomeSection } from './components/WelcomeSection';
 import { SALON_SERVICES, SHOWCASE_STOPS, type SalonService } from './data/salonData';
@@ -263,11 +262,7 @@ export function App() {
 
         <WelcomeSection />
 
-        <WatercolorSectionTransition variant="lavender" />
-
         <ServiceMenuSection onBookService={openBookingWithService} />
-
-        <WatercolorSectionTransition variant="pink" flip />
 
         <StudioTeamSection />
 
