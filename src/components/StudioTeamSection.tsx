@@ -1,6 +1,5 @@
 import { STUDIO_STANDARDS, STYLIST_TEAM } from '../data/salonData';
 import { RevealBlock, WordReveal } from './MotionPrimitives';
-import { YourMomentSticker } from './SalonStickers';
 import {
   BeautyIllustration,
   OrganicImageReveal,
@@ -20,9 +19,11 @@ export function StudioTeamSection() {
         {/* Top Artistic Beauty Experience Header + Female Side-Profile Illustration */}
         <div className="grid gap-10 lg:grid-cols-12 lg:items-center">
           <div className="lg:col-span-7">
-            <div className="mb-4 flex flex-wrap items-center gap-4">
-              <YourMomentSticker />
-              <BeautyIllustration tool="mirror" className="hidden h-14 w-10 sm:block" />
+            <div className="mb-4 flex items-center gap-3">
+              <BeautyIllustration tool="mirror" className="h-12 w-9" />
+              <span className="text-xs font-bold tracking-[0.16em] uppercase text-[var(--color-orchid-hover)]">
+                The Salon Experience
+              </span>
             </div>
 
             <h2 className="heading-display font-bold leading-[0.98] tracking-[-0.03em] text-[var(--color-deep-violet)]">

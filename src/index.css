@@ -68,15 +68,15 @@
     linear-gradient(
       to right,
       rgba(0, 0, 0, 0) 0%,
-      rgba(0, 0, 0, 0.72) 7%,
-      rgba(0, 0, 0, 1) 15%,
-      rgba(0, 0, 0, 1) 92%,
+      rgba(0, 0, 0, 0.45) 10%,
+      rgba(0, 0, 0, 1) 22%,
+      rgba(0, 0, 0, 1) 93%,
       rgba(0, 0, 0, 0) 100%
     ),
     linear-gradient(
       to bottom,
       rgba(0, 0, 0, 0) 0%,
-      rgba(0, 0, 0, 1) 7%,
+      rgba(0, 0, 0, 1) 9%,
       rgba(0, 0, 0, 1) 91%,
       rgba(0, 0, 0, 0) 100%
     );
@@ -85,15 +85,15 @@
     linear-gradient(
       to right,
       rgba(0, 0, 0, 0) 0%,
-      rgba(0, 0, 0, 0.72) 7%,
-      rgba(0, 0, 0, 1) 15%,
-      rgba(0, 0, 0, 1) 92%,
+      rgba(0, 0, 0, 0.45) 10%,
+      rgba(0, 0, 0, 1) 22%,
+      rgba(0, 0, 0, 1) 93%,
       rgba(0, 0, 0, 0) 100%
     ),
     linear-gradient(
       to bottom,
       rgba(0, 0, 0, 0) 0%,
-      rgba(0, 0, 0, 1) 7%,
+      rgba(0, 0, 0, 1) 9%,
       rgba(0, 0, 0, 1) 91%,
       rgba(0, 0, 0, 0) 100%
     );
@@ -220,58 +220,58 @@
     opacity: 0;
     transform: translate3d(0, 14px, 0) scale(0.97);
   }
-  22% {
+  18% {
     opacity: 1;
     transform: translate3d(0, 0, 0) scale(1);
   }
-  66% {
+  72% {
     opacity: 1;
     transform: translate3d(0, 0, 0) scale(1);
   }
   100% {
     opacity: 0;
-    transform: translate3d(0, -18px, 0) scale(0.98);
+    transform: translate3d(0, -16px, 0) scale(0.98);
   }
 }
 
 @keyframes introCurtainLiftPrimary {
   0%,
-  46% {
+  52% {
     transform: translate3d(0, 0%, 0);
   }
   100% {
-    transform: translate3d(0, -116%, 0);
+    transform: translate3d(0, -118%, 0);
   }
 }
 
 @keyframes introCurtainLiftSecondary {
   0%,
-  54% {
+  58% {
     transform: translate3d(0, 0%, 0);
   }
   100% {
-    transform: translate3d(0, -116%, 0);
+    transform: translate3d(0, -118%, 0);
   }
 }
 
 .intro-stroke-right {
-  animation: introPaintSwipeRight 0.78s var(--ease-editorial) 0.12s both;
+  animation: introPaintSwipeRight 0.9s var(--ease-editorial) 0.1s both;
 }
 
 .intro-stroke-left {
-  animation: introPaintSwipeLeft 0.78s var(--ease-editorial) 0.34s both;
+  animation: introPaintSwipeLeft 0.9s var(--ease-editorial) 0.3s both;
 }
 
 .intro-signature {
-  animation: introSignatureMotion 1.38s var(--ease-editorial) both;
+  animation: introSignatureMotion 1.6s var(--ease-editorial) both;
 }
 
 .intro-curtain-primary {
-  animation: introCurtainLiftPrimary 1.72s cubic-bezier(0.76, 0, 0.24, 1) forwards;
+  animation: introCurtainLiftPrimary 2.05s cubic-bezier(0.76, 0, 0.24, 1) forwards;
 }
 
 .intro-curtain-secondary {
-  animation: introCurtainLiftSecondary 1.9s cubic-bezier(0.76, 0, 0.24, 1) forwards;
+  animation: introCurtainLiftSecondary 2.25s cubic-bezier(0.76, 0, 0.24, 1) forwards;
 }
 
 @media (prefers-reduced-motion: reduce) {

@@ -7,7 +7,6 @@ import {
 } from '../data/salonData';
 import { cn } from '../utils/cn';
 import { MagneticButton, WordReveal } from './MotionPrimitives';
-import { RefreshRestyleRenewSticker } from './SalonStickers';
 import {
   BeautyIllustration,
   WatercolorBackground,
@@ -87,13 +86,10 @@ export function ServiceMenuSection({ onBookService }: ServiceMenuSectionProps) {
             </h2>
           </div>
 
-          <div className="flex flex-col items-start gap-4 sm:flex-row sm:items-center">
-            <p className="max-w-md text-sm leading-relaxed text-[var(--color-ink-muted)] sm:text-base">
-              Every appointment opens with a thoughtful texture and lifestyle consultation. Transparent
-              pricing with botanical finishing care included.
-            </p>
-            <RefreshRestyleRenewSticker className="hidden shrink-0 sm:inline-flex" />
-          </div>
+          <p className="max-w-md text-sm leading-relaxed text-[var(--color-ink-muted)] sm:text-base">
+            Every appointment opens with a thoughtful texture and lifestyle consultation. Transparent
+            pricing with botanical finishing care included.
+          </p>
         </div>
 
         {/* Clean Underline Category Tabs */}

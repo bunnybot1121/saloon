@@ -2,7 +2,6 @@ import { CRAFT_CALLOUTS } from '../data/salonData';
 import { cn } from '../utils/cn';
 import { RevealBlock, WordReveal } from './MotionPrimitives';
 import { BrushUnderline, SparkleAccent } from './SalonArt';
-import { BeautyBeginsWithYouSticker } from './SalonStickers';
 import {
   BeautyIllustration,
   FloralDecoration,
@@ -57,8 +56,11 @@ export function WelcomeSection() {
           <div className="grid gap-12 lg:grid-cols-12 lg:items-center">
             {/* Left 7 Cols: Beauty Magazine Editorial Typography + Craft Pillars */}
             <div className="lg:col-span-7">
-              <div className="mb-5 flex flex-wrap items-center gap-4">
-                <BeautyBeginsWithYouSticker />
+              <div className="mb-4 flex items-center gap-2.5 text-[var(--color-orchid-hover)]">
+                <SparkleAccent className="size-4" />
+                <span className="text-xs font-bold tracking-[0.16em] uppercase">
+                  Studio Philosophy
+                </span>
               </div>
 
               <h2 className="heading-display font-bold leading-[0.98] tracking-[-0.03em] text-[var(--color-deep-violet)]">

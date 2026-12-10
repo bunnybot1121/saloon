@@ -6,7 +6,6 @@ import {
 import { cn } from '../utils/cn';
 import { MagneticButton } from './MotionPrimitives';
 import { BrushUnderline, SparkleAccent } from './SalonArt';
-import { GoodHairDaySticker, YourBeautyEditSticker } from './SalonStickers';
 import { ScrollCanvas } from './ScrollCanvas';
 import {
   BeautyIllustration,
@@ -104,10 +103,6 @@ export function WalkthroughSection({
                   transform: 'translate3d(0, calc(var(--beat-y, 0) * 1px), 0)',
                 }}
               >
-                <div className="mb-3 flex items-center gap-3 lg:hidden">
-                  <YourBeautyEditSticker className="w-24 shrink-0" />
-                </div>
-
                 <h1 className="heading-hero font-bold leading-[0.94] tracking-[-0.03em] text-[var(--color-deep-violet)]">
                   <span className="inline-flex items-start gap-2 sm:whitespace-nowrap">
                     <span>Good hair.</span>
@@ -191,39 +186,13 @@ export function WalkthroughSection({
                   {safeStageIndex === 1 && (
                     <BeautyIllustration tool="scissors" className="h-16 w-14 object-contain" />
                   )}
-                  {safeStageIndex === 2 && (
-                    <img
-                      src="/assets/beauty-editorial/stickers/a-little-self-love.webp"
-                      alt=""
-                      aria-hidden="true"
-                      className="pointer-events-none h-auto w-44 select-none object-contain drop-shadow-[0_10px_18px_rgba(89,37,79,0.14)] sm:w-48"
-                      style={{
-                        transform: 'rotate(calc(-6deg + var(--tour-p, 0) * 12deg))',
-                      }}
-                    />
-                  )}
                   {safeStageIndex === 3 && (
-                    <img
-                      src="/assets/beauty-editorial/stickers/salon-experience.webp"
-                      alt=""
-                      aria-hidden="true"
-                      className="pointer-events-none h-auto w-44 select-none object-contain drop-shadow-[0_10px_18px_rgba(89,37,79,0.14)] sm:w-48"
-                      style={{
-                        transform: 'rotate(calc(3deg - var(--tour-p, 0) * 8deg))',
-                      }}
-                    />
+                    <BeautyIllustration tool="mirror" className="h-20 w-14 object-contain" />
                   )}
-                  {safeStageIndex === 4 && (
-                    <img
-                      src="/assets/beauty-editorial/stickers/confidence-looks-good.webp"
-                      alt=""
-                      aria-hidden="true"
-                      className="pointer-events-none h-auto w-44 select-none object-contain drop-shadow-[0_10px_18px_rgba(89,37,79,0.14)] sm:w-48"
-                      style={{
-                        transform: 'rotate(calc(-4deg + var(--tour-p, 0) * 10deg))',
-                      }}
-                    />
+                  {(safeStageIndex === 2 || safeStageIndex === 4) && (
+                    <SparkleAccent className="size-5 text-[var(--color-dusty-rose)]" />
                   )}
+                  <div className="h-px w-12 bg-[var(--color-border-strong)]" aria-hidden="true" />
                 </div>
 
                 <h2 className="heading-section font-bold leading-[1.0] tracking-[-0.025em] text-[var(--color-deep-violet)]">
@@ -257,7 +226,6 @@ export function WalkthroughSection({
                   transform: 'translate3d(0, calc(var(--beat-y, 0) * 1px), 0)',
                 }}
               >
-                <GoodHairDaySticker className="mb-3 hidden w-24 sm:inline-block" />
                 <h2 className="heading-section font-bold leading-[1.0] tracking-[-0.025em] text-[var(--color-deep-violet)]">
                   <span className="block">{activeStop.headlineLead}</span>
                   <span className="font-italic relative inline-block font-semibold italic text-[var(--color-dusty-rose-aa)]">
@@ -359,17 +327,8 @@ export function WalkthroughSection({
             )}
           </div>
 
-          {/* ZONE B: Protected Safety & Blending Buffer + Purposeful Hero Sticker */}
-          <div className="relative hidden md:order-2 md:flex md:h-full md:items-start md:justify-center">
-            {safeStageIndex === 0 && (
-              <YourBeautyEditSticker
-                className="mt-[22vh] hidden shrink-0 lg:block z-[var(--z-stickers)]"
-                style={{
-                  transform: 'rotate(calc(-4deg + var(--tour-p, 0) * 18deg))',
-                }}
-              />
-            )}
-          </div>
+          {/* ZONE B: Protected Safety & Blending Buffer */}
+          <div aria-hidden="true" className="hidden md:order-2 md:block md:h-full" />
 
           {/* LAYER 2 & 3: Clipped Cinematic Viewport (Zone C — strictly preserved) */}
           <div

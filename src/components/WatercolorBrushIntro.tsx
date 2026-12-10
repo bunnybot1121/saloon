@@ -98,7 +98,7 @@ export function WatercolorBrushIntro() {
     if (!visible) return;
     const timer = window.setTimeout(() => {
       setVisible(false);
-    }, 1960);
+    }, 2320);
 
     return () => window.clearTimeout(timer);
   }, [visible]);
@@ -142,19 +142,19 @@ export function WatercolorBrushIntro() {
         <img
           src="/assets/beauty-editorial/watercolor/watercolor-clouds-dual.webp"
           alt=""
-          className="pointer-events-none absolute inset-0 h-full w-full object-cover opacity-30 mix-blend-soft-light"
+          className="pointer-events-none absolute inset-0 h-full w-full object-cover opacity-45"
         />
 
         {/* Progressive Lavender & Pink Watercolor Brushstrokes Across the Paint Canvas */}
         <img
           src="/assets/beauty-editorial/brushstrokes/brushstroke-lavender.webp"
           alt=""
-          className="intro-stroke-right pointer-events-none absolute -left-16 top-[10%] h-auto w-[75vw] max-w-[780px] -rotate-6 opacity-80 mix-blend-soft-light sm:top-[14%]"
+          className="intro-stroke-right pointer-events-none absolute -left-16 top-[10%] h-auto w-[75vw] max-w-[780px] -rotate-6 opacity-90 sm:top-[14%]"
         />
         <img
           src="/assets/beauty-editorial/brushstrokes/brushstroke-pink.webp"
           alt=""
-          className="intro-stroke-left pointer-events-none absolute -right-12 bottom-[12%] h-auto w-[75vw] max-w-[760px] rotate-6 opacity-80 mix-blend-soft-light sm:bottom-[15%]"
+          className="intro-stroke-left pointer-events-none absolute -right-12 bottom-[12%] h-auto w-[75vw] max-w-[760px] rotate-6 opacity-90 sm:bottom-[15%]"
         />
 
         {/* Centered Editorial Signature */}

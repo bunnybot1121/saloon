@@ -1,7 +1,7 @@
 import { FEATURED_BOOKING_SERVICES, STUDIO_INFO, type SalonService } from '../data/salonData';
 import { MagneticButton, RevealBlock, WordReveal } from './MotionPrimitives';
 import { BrushUnderline } from './SalonArt';
-import { BookYourChairRibbon, MakeTimeSticker } from './SalonStickers';
+import { MakeTimeSticker } from './SalonStickers';
 import { FloralDecoration, WatercolorBackground } from './WatercolorBackground';
 
 interface VisitSectionProps {
@@ -27,9 +27,8 @@ export function VisitSection({ onOpenBooking }: VisitSectionProps) {
         <div className="grid gap-12 lg:grid-cols-12 lg:items-end">
           {/* Left 7 Cols: Rich Deep Plum Editorial Headline + Stickers + Primary Booking Action */}
           <div className="lg:col-span-7">
-            <div className="mb-5 flex flex-wrap items-center gap-4">
+            <div className="mb-4 flex items-center">
               <MakeTimeSticker />
-              <BookYourChairRibbon onClick={() => onOpenBooking()} />
             </div>
 
             <h2 className="heading-hero mt-2 font-bold leading-[0.95] tracking-[-0.03em] text-[var(--color-soft-white)]">

@@ -1,7 +1,6 @@
 import { CLIENT_REVIEWS } from '../data/salonData';
 import { RevealBlock, WordReveal } from './MotionPrimitives';
 import { SparkleAccent } from './SalonArt';
-import { MadeForYouSticker } from './SalonStickers';
 import {
   BeautyIllustration,
   FloralDecoration,
@@ -40,18 +39,15 @@ export function TestimonialsSection() {
             </h2>
           </div>
 
-          <div className="flex items-center gap-4">
-            <MadeForYouSticker className="hidden sm:inline-flex" />
-            <div className="flex items-baseline gap-3">
-              <span className="font-display text-4xl font-bold tabular-nums text-[var(--color-deep-violet)]">
-                4.9 / 5
-              </span>
-              <span className="text-xs font-bold leading-tight text-[var(--color-ink-muted)]">
-                Local guest rating
-                <br />
-                Families &amp; Bridal Studio
-              </span>
-            </div>
+          <div className="flex items-baseline gap-3">
+            <span className="font-display text-4xl font-bold tabular-nums text-[var(--color-deep-violet)]">
+              4.9 / 5
+            </span>
+            <span className="text-xs font-bold leading-tight text-[var(--color-ink-muted)]">
+              Local guest rating
+              <br />
+              Families &amp; Bridal Studio
+            </span>
           </div>
         </div>
 
