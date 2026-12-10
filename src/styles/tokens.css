@@ -1,0 +1,78 @@
+:root {
+  /* ========================================================================
+     LM STUDIO — "THE BEAUTY EDIT" COLOR & EDITORIAL TOKENS
+     ======================================================================== */
+
+  /* Core Brand Palette */
+  --color-cream: #FFF6E9;          /* Vanilla Paper — primary ~55% neutral canvas */
+  --color-cream-bright: #FFFBF4;
+  --color-paper: #FFF6E9;
+  --color-coral: #EF493F;          /* Cherry Coral — signature statement accent */
+  --color-coral-btn: #C92E25;      /* WCAG AA >= 5.1:1 with Vanilla Paper text */
+  --color-coral-deep: #A8231B;
+  --color-butter: #FFE17B;         /* Butter Yellow — playful highlights & stickers */
+  --color-petal: #F6D7DE;          /* Petal Pink — subtle supporting accent */
+  --color-petal-tint: #FCF0F3;
+  --color-lilac: #B9ADE9;          /* Digital Lilac — controlled creative contrast */
+  --color-lilac-tint: #F4F1FC;
+  --color-cherry: #35252E;         /* Black Cherry — deep editorial contrast */
+  --color-cherry-deep: #24171F;
+  --color-teal: #174C46;           /* Original Botanical Teal */
+  --color-teal-deep: #103733;
+
+  /* Semantic Ink & Contrast Tokens (WCAG AA >= 4.5:1) */
+  --color-studio-bg: var(--color-cream);
+  --color-ink: var(--color-cherry);
+  --color-ink-muted: #523E49;
+  --color-ink-subtle: #6B5561;
+  --color-on-dark: var(--color-cream);
+  --color-on-dark-muted: rgba(255, 246, 233, 0.82);
+
+  /* Brand Actions */
+  --color-accent: var(--color-coral-btn);
+  --color-accent-hover: var(--color-coral-deep);
+  --color-on-accent: var(--color-cream);
+
+  /* Semantic Status */
+  --color-success: var(--color-teal);
+  --color-success-tint: #E4F0EC;
+  --color-error: #A8231B;
+  --color-error-tint: #FDECEB;
+
+  /* Editorial Hairlines */
+  --color-border: rgba(53, 37, 46, 0.14);
+  --color-border-strong: rgba(53, 37, 46, 0.3);
+  --color-border-light: rgba(255, 246, 233, 0.22);
+
+  /* Typography — Coherent 2-Family Pairing */
+  --font-display: 'Fraunces', Georgia, serif;
+  --font-sans: 'Manrope', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* Fluid Editorial Scale */
+  --text-hero: clamp(2.7rem, 5.2vw, 5.45rem);
+  --text-display: clamp(2.25rem, 4.3vw, 4.3rem);
+  --text-section: clamp(1.9rem, 3.1vw, 3.15rem);
+  --text-service: clamp(1.45rem, 2.2vw, 2.15rem);
+  --text-quote: clamp(1.5rem, 2.5vw, 2.45rem);
+  --text-footer-mark: clamp(3.1rem, 9vw, 8rem);
+
+  /* Spacing & Layout */
+  --header-height: 76px;
+  --container-max: 1400px;
+  --section-pad-y: clamp(4.25rem, 7.5vw, 7rem);
+
+  /* Consistent Radius Scale */
+  --radius-control: 9999px;
+  --radius-frame: 20px;
+
+  /* Atmospheric Depth */
+  --shadow-soft: 0 18px 46px -22px rgba(53, 37, 46, 0.18);
+  --shadow-drawer: -16px 0 48px -12px rgba(36, 23, 31, 0.28);
+
+  /* Motion */
+  --duration-fast: 200ms;
+  --duration-base: 380ms;
+  --duration-slow: 720ms;
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-playful: cubic-bezier(0.34, 1.56, 0.64, 1);
+}

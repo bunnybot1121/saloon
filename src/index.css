@@ -1,0 +1,243 @@
+@import "tailwindcss";
+@import "./styles/tokens.css";
+
+@layer base {
+  html,
+  body {
+    background-color: var(--color-cream);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    overflow-x: clip;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: var(--font-display);
+    font-variation-settings: "SOFT" 40, "WONK" 1;
+  }
+
+  .heading-hero {
+    font-size: var(--text-hero);
+  }
+
+  .heading-display {
+    font-size: var(--text-display);
+  }
+
+  .heading-section {
+    font-size: var(--text-section);
+  }
+
+  .heading-service {
+    font-size: var(--text-service);
+  }
+
+  .heading-quote {
+    font-size: var(--text-quote);
+  }
+
+  .heading-footer-mark {
+    font-size: var(--text-footer-mark);
+  }
+
+  ::selection {
+    background-color: var(--color-coral);
+    color: var(--color-cream);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-coral);
+    outline-offset: 3px;
+  }
+}
+
+/* Fixed non-moving watercolor alpha mask applied strictly to the Zone C clipping viewport */
+.cinematic-viewport-mask {
+  -webkit-mask-image:
+    linear-gradient(
+      to right,
+      rgba(0, 0, 0, 0) 0%,
+      rgba(0, 0, 0, 0.72) 6%,
+      rgba(0, 0, 0, 1) 14%,
+      rgba(0, 0, 0, 1) 93%,
+      rgba(0, 0, 0, 0) 100%
+    ),
+    linear-gradient(
+      to bottom,
+      rgba(0, 0, 0, 0) 0%,
+      rgba(0, 0, 0, 1) 6%,
+      rgba(0, 0, 0, 1) 92%,
+      rgba(0, 0, 0, 0) 100%
+    );
+  -webkit-mask-composite: source-in;
+  mask-image:
+    linear-gradient(
+      to right,
+      rgba(0, 0, 0, 0) 0%,
+      rgba(0, 0, 0, 0.72) 6%,
+      rgba(0, 0, 0, 1) 14%,
+      rgba(0, 0, 0, 1) 93%,
+      rgba(0, 0, 0, 0) 100%
+    ),
+    linear-gradient(
+      to bottom,
+      rgba(0, 0, 0, 0) 0%,
+      rgba(0, 0, 0, 1) 6%,
+      rgba(0, 0, 0, 1) 92%,
+      rgba(0, 0, 0, 0) 100%
+    );
+  mask-composite: intersect;
+}
+
+@media (max-width: 1023px) {
+  .cinematic-viewport-mask {
+    -webkit-mask-image: linear-gradient(
+      to bottom,
+      rgba(0, 0, 0, 1) 0%,
+      rgba(0, 0, 0, 1) 76%,
+      rgba(0, 0, 0, 0) 100%
+    );
+    mask-image: linear-gradient(
+      to bottom,
+      rgba(0, 0, 0, 1) 0%,
+      rgba(0, 0, 0, 1) 76%,
+      rgba(0, 0, 0, 0) 100%
+    );
+  }
+}
+
+/* Animated editorial link underline */
+.editorial-link {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.editorial-link::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -3px;
+  width: 100%;
+  height: 1.5px;
+  background-color: currentColor;
+  transform: scaleX(0);
+  transform-origin: right center;
+  transition: transform var(--duration-base) var(--ease-editorial);
+}
+
+.editorial-link:hover::after,
+.editorial-link:focus-visible::after {
+  transform: scaleX(1);
+  transform-origin: left center;
+}
+
+.salon-control {
+  transition:
+    transform var(--duration-fast) var(--ease-playful),
+    background-color var(--duration-fast) var(--ease-editorial),
+    border-color var(--duration-fast) var(--ease-editorial),
+    color var(--duration-fast) var(--ease-editorial),
+    opacity var(--duration-fast) var(--ease-editorial);
+}
+
+/* Selective organic arch framing */
+.mask-arch {
+  border-radius: 50% 50% var(--radius-frame) var(--radius-frame) / 36% 36% var(--radius-frame) var(--radius-frame);
+}
+
+/* Full-screen Color-Wash Entrance animations (total ~1.55s) */
+@keyframes coralWashSweep {
+  0% {
+    transform: translate3d(0, 0%, 0);
+  }
+  42% {
+    transform: translate3d(0, 0%, 0);
+  }
+  100% {
+    transform: translate3d(0, -108%, 0);
+  }
+}
+
+@keyframes butterWashSweep {
+  0% {
+    transform: translate3d(0, 0%, 0);
+  }
+  52% {
+    transform: translate3d(0, 0%, 0);
+  }
+  100% {
+    transform: translate3d(0, -108%, 0);
+  }
+}
+
+@keyframes washWordmark {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 14px, 0);
+  }
+  25% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+  65% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    opacity: 0;
+    transform: translate3d(0, -16px, 0);
+  }
+}
+
+.animate-coral-wash {
+  animation: coralWashSweep 1.45s var(--ease-editorial) forwards;
+}
+
+.animate-butter-wash {
+  animation: butterWashSweep 1.55s var(--ease-editorial) forwards;
+}
+
+.animate-wash-wordmark {
+  animation: washWordmark 1.25s var(--ease-editorial) forwards;
+}
+
+@keyframes marqueeScroll {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.animate-marquee {
+  animation: marqueeScroll 34s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-marquee,
+  .animate-coral-wash,
+  .animate-butter-wash,
+  .animate-wash-wordmark {
+    animation: none !important;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
