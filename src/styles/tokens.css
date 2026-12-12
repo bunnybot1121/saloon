@@ -54,7 +54,7 @@
   --font-sans: 'Manrope', -apple-system, BlinkMacSystemFont, sans-serif;
 
   /* Fluid Editorial Scale */
-  --text-hero: clamp(2.7rem, 4.8vw, 5.85rem);
+  --text-hero: clamp(2.9rem, 5.55vw, 6.65rem);
   --text-display: clamp(2.35rem, 4.5vw, 4.95rem);
   --text-section: clamp(2rem, 3.3vw, 3.35rem);
   --text-secondary: clamp(1.75rem, 2.6vw, 2.75rem);
